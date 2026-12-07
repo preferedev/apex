@@ -1,0 +1,41 @@
+{
+  "generated_utc": "2026-12-07T19:41:35Z",
+  "note": "Integrity references for larger local/raw evidence files. Raw rollout JSONL files and final-audit cost details are intentionally not included in this public repository.",
+  "run_ids": {
+    "frozen_control": "eval-lean-20261204-210000",
+    "fixed": "fixed-trial-20261205054739",
+    "adaptive": "adaptive-trial-20261205091617"
+  },
+  "sha256": {
+    "frozen_control_rows": "c0027f6f4f5cefcfe8f71860590f3fdc5f5cf4a3b7a1f04e4566e0e07b5cdf6d",
+    "fixed_eval_rows": "bc7fbf7dab08fa38ac027f7cfb7421c61df1c3babb528534568ef979505e9561",
+    "adaptive_eval_rows": "23fa115e249bce5c432cb8ea9c6d7ad165c15166bcad2b9d0cf460cc0ffde656",
+    "fixed_final_audit": "bef887e0b99c62245f2ee24eae041fa1feba69a50701e2535e2907fe83922112",
+    "adaptive_final_audit": "636b269fb73a5342704a5bcd7c1574193c2084b37f95dd217f0c21a0ab492a44"
+  },
+  "coverage": {
+    "eval_items": 871,
+    "split_counts": {
+      "test_id": 500,
+      "fresh": 171,
+      "ood": 200
+    },
+    "fixed_rows": 871,
+    "adaptive_rows": 871,
+    "base_rows": 2613
+  },
+  "integrity_checks": {
+    "fixed_rows_unique": 871,
+    "adaptive_rows_unique": 871,
+    "seed_rule": "request_seed == sample_index",
+    "fixed_final_audit_passed": true,
+    "adaptive_final_audit_passed_integrity": true
+  },
+  "huggingface": {
+    "repo": "preferedev/gpt-oss-apex",
+    "revision_checked": "751b0b3feb15dee532945e591dc420c145bc711a",
+    "checked_local_date": "2026-12-08",
+    "readme_matches_local_upload_copy": true,
+    "eval_images_match_local_upload_copies": true
+  }
+}

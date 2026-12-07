@@ -1,0 +1,51 @@
+{
+  "arm": "fixed-shortening",
+  "run_id": "fixed-trial-20261205054739",
+  "control_run": "eval-lean-20261204-210000",
+  "rows": 871,
+  "combos": {
+    "test_id": {
+      "items": 500,
+      "correct": 458,
+      "natural_boxes": 479,
+      "zero_finals": 11,
+      "length_stops": 9,
+      "tokens": 5498516,
+      "reasoning_tokens": 5336588
+    },
+    "fresh": {
+      "items": 171,
+      "correct": 137,
+      "natural_boxes": 152,
+      "zero_finals": 15,
+      "length_stops": 13,
+      "tokens": 4040374,
+      "reasoning_tokens": 3965978
+    },
+    "ood": {
+      "items": 200,
+      "correct": 200,
+      "natural_boxes": 200,
+      "zero_finals": 0,
+      "length_stops": 0,
+      "tokens": 538519,
+      "reasoning_tokens": 522130
+    }
+  },
+  "preflight": {
+    "items": 40,
+    "natural_box": 39,
+    "correct": 36,
+    "length_stops": 1,
+    "zero_finals": 1,
+    "required_natural_box": 36,
+    "passed": true
+  },
+  "aborted": false,
+  "base_high_control": {
+    "items": 871,
+    "correct": 777,
+    "mean_reasoning_tokens": 16291.595866819747
+  },
+  "wall_seconds": 5693.934348446
+}

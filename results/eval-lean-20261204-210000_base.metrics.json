@@ -1,0 +1,71 @@
+{
+  "arm": "base",
+  "run_id": "eval-lean-20261204-210000",
+  "rows": 2613,
+  "combos": {
+    "test_id-low": {
+      "items": 500,
+      "correct": 352,
+      "length_stops": 0,
+      "tokens": 491903,
+      "reasoning_tokens": 393563
+    },
+    "test_id-medium": {
+      "items": 500,
+      "correct": 436,
+      "length_stops": 0,
+      "tokens": 1981823,
+      "reasoning_tokens": 1824962
+    },
+    "test_id-high": {
+      "items": 500,
+      "correct": 446,
+      "length_stops": 19,
+      "tokens": 8261628,
+      "reasoning_tokens": 7994913
+    },
+    "fresh-low": {
+      "items": 171,
+      "correct": 55,
+      "length_stops": 0,
+      "tokens": 195962,
+      "reasoning_tokens": 172973
+    },
+    "fresh-medium": {
+      "items": 171,
+      "correct": 118,
+      "length_stops": 0,
+      "tokens": 1422265,
+      "reasoning_tokens": 1359961
+    },
+    "fresh-high": {
+      "items": 171,
+      "correct": 134,
+      "length_stops": 27,
+      "tokens": 5474495,
+      "reasoning_tokens": 5363883
+    },
+    "ood-low": {
+      "items": 200,
+      "correct": 178,
+      "length_stops": 0,
+      "tokens": 126671,
+      "reasoning_tokens": 93058
+    },
+    "ood-medium": {
+      "items": 200,
+      "correct": 193,
+      "length_stops": 0,
+      "tokens": 399219,
+      "reasoning_tokens": 357094
+    },
+    "ood-high": {
+      "items": 200,
+      "correct": 197,
+      "length_stops": 0,
+      "tokens": 867371,
+      "reasoning_tokens": 831184
+    }
+  },
+  "wall_seconds": 11356.095595487
+}
